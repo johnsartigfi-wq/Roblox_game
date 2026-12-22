@@ -82,7 +82,7 @@ This phase is a checkpoint. Nothing in Phase 2 or later starts until the owner h
   2. What did you want to do next that you couldn't?
   3. Do you want to keep building this idea, change it, or try a different one?
 - Act on the answer. Changing or replacing the idea here costs days; changing it after Phase 2 costs weeks. A second or third demo is a good use of time.
-- Record the owner's decision and feedback in `CLAUDE.md` before moving on.
+- Record the owner's decision and feedback in `PROGRESS.md` before moving on.
 
 ## Phase 2: A complete small game
 
