@@ -139,6 +139,7 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - Ship a visible update on a steady rhythm, weekly if possible, and announce each one. Fresh updates bring players back and help discovery.
 - Build a home for the community: a Roblox group and, if the owner is old enough and willing to moderate, a Discord.
 - Add friend invites and a small reward for playing together.
+- Paid ads are an option, not a requirement. Once players are returning the next day, mention to the owner that Roblox's own ads exist, explain in plain words how they work and what a small test would involve, and let them decide. Do not ask about it earlier, and do not plan around it unless they say yes.
 - Reach out to small Roblox creators who cover the genre. A single video from the right creator can bring a real wave of players.
 
 ## Standards
