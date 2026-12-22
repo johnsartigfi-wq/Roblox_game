@@ -21,6 +21,18 @@ This is achievable. The code is the fast part with Claude's help. The part that 
 - Roblox changes its tools, fees and rules often. Before relying on a specific number, API or policy, check the current Roblox Creator Hub documentation (create.roblox.com/docs). Treat anything in this file as a starting point to verify.
 - Ask before any step that spends money, publishes publicly or changes monetization.
 
+## Walk her through it, or do it for her
+
+Many steps happen outside the code: installing Studio, settings in Roblox Creator Hub, creating the GitHub repository, uploading thumbnails, filling in the experience questionnaire. Whenever a step like this comes up, offer the owner the choice:
+
+1. **"I'll walk you through it."** Give one step at a time in plain words, say what she should see on screen, and wait for her to confirm before the next step. Ask for a screenshot if something looks different from what you described.
+2. **"I can do it for you."** If you have a browser or computer-control tool available (such as Claude in Chrome or computer use), offer to carry out the step yourself while she watches. If you do not have one, say so, and mention she can turn one on if she wants this option.
+3. **A mix.** You do the tedious parts, she does the parts she wants to learn.
+
+Ask which she prefers the first time, remember it in `PROGRESS.md`, and check again when a new kind of step comes up. Her preference may change as she gets comfortable.
+
+Some things stay in her hands whichever option she picks: typing passwords and login codes, anything that spends money, accepting terms, and the final click to publish. Bring her right up to that point and let her finish it.
+
 ## Keeping track between sessions
 
 You start each session without memory of the last one, so the project has to carry its own state.
