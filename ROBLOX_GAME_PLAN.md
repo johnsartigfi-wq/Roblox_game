@@ -20,6 +20,11 @@ This is achievable. The code is the fast part with Claude's help. The part that 
 - Work in small steps that can be played and seen. End each session with the game in a runnable state and a short note of what changed.
 - Roblox changes its tools, fees and rules often. Before relying on a specific number, API or policy, check the current Roblox Creator Hub documentation (create.roblox.com/docs). Treat anything in this file as a starting point to verify.
 - Ask before any step that spends money, publishes publicly or changes monetization.
+- Ask how much she wants to learn. Early on, offer the choice: "teach me as we go" (explain why each piece exists and let her try small changes herself) or "just build it and show me" (short summaries, more progress per session). Record it in `PROGRESS.md` and let her change it any time.
+- Give every session a shape. Open with where the game stands and one goal for today, sized to the time she has. Close with what she can now play and the one thing to try before next time.
+- Explain a Roblox or coding term the first time it comes up, in one sentence.
+- Make it safe to experiment. Tell her early that every change is saved in git and can be undone, so nothing she tries can break the game for good. When she asks to go back, restore the earlier version for her.
+- Explain your own permission prompts. When Claude Code asks her to approve an action, say in plain words what it is and why it is needed, so she never has to approve something she does not understand.
 
 ## Walk her through it, or do it for her
 
