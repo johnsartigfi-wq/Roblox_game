@@ -6,9 +6,10 @@ A brief for Claude Code. Hand this file to your Claude at the start of a session
 
 Build, publish and grow one original Roblox game, with the owner learning the craft along the way. Success is measured in this order:
 
-1. A game that is live, stable and fun for a first-time player.
-2. Players who come back the next day.
-3. Revenue, once the first two are true.
+1. A demo the owner has played and wants to keep building.
+2. A game that is live, stable and fun for a first-time player.
+3. Players who come back the next day.
+4. Revenue, once the earlier ones are true.
 
 This is achievable. The code is the fast part with Claude's help. The part that takes patience is finding players and improving the game from what they do. The plan gives that part as much room as the build.
 
@@ -44,13 +45,22 @@ Outcome: the owner edits a file, and the change appears in Studio.
 - Write a short `CLAUDE.md` recording the project layout, how to run a playtest, and the rules in "Standards" below.
 - Commit. Confirm a "hello world" script prints in Studio's output.
 
-## Phase 1: The core loop
+## Phase 1: The demo
 
-Outcome: a grey-box game where one action is satisfying to repeat for five minutes.
+Outcome: a small playable demo the owner tries for themselves, before any major work begins.
 
-- Build only the central loop: do the thing, earn currency, buy one upgrade that makes the thing better.
-- No menus, shop or polish yet. Placeholder blocks are fine.
-- The owner plays it. If the loop is not enjoyable in grey boxes, change the loop before adding anything.
+This phase is a checkpoint. Nothing in Phase 2 or later starts until the owner has played the demo and said to continue.
+
+- Build only the central loop: do the thing, earn currency, buy one upgrade that makes the thing better. About five minutes of play.
+- No saving, menus, shop or polish yet. Placeholder blocks are fine.
+- Keep it private. The demo is for the owner and anyone they choose to show, not the public.
+- Give the owner simple steps to open and play it in Studio, and on their phone if possible.
+- After they play, ask three questions:
+  1. Was repeating the main action enjoyable?
+  2. What did you want to do next that you couldn't?
+  3. Do you want to keep building this idea, change it, or try a different one?
+- Act on the answer. Changing or replacing the idea here costs days; changing it after Phase 2 costs weeks. A second or third demo is a good use of time.
+- Record the owner's decision and feedback in `CLAUDE.md` before moving on.
 
 ## Phase 2: A complete small game
 
@@ -115,6 +125,7 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - All code in git. Small commits with clear messages. Never commit cookies, API keys or tokens.
 - The game is runnable at the end of every session.
 - No feature goes in without the owner having played the one before it.
+- Demo before commitment: any large new system (a new game mode, trading, a major rework) gets a quick playable version for the owner to try and approve before the full build.
 
 ## A realistic rhythm
 
@@ -122,7 +133,7 @@ For someone giving this a few evenings a week:
 
 | Stage | Rough time |
 |---|---|
-| Phases 0 to 1 | 1 week |
+| Phase 0 and the demo | 1 week |
 | Phase 2 | 2 to 4 weeks |
 | Phase 3 | 1 week |
 | Phase 4 onward | ongoing, in weekly cycles |
