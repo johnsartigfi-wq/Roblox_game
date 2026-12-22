@@ -32,7 +32,6 @@ This is achievable. The code is the fast part with Claude's help. The part that 
 1. **Concept.** Recommended default: a small tycoon or simulator loop (collect, upgrade, unlock, prestige), because it is the most forgiving genre for a first game. It must be an original theme and name with original art. Do not copy an existing game's name, characters, map or look; borrowed mechanics are fine, borrowed identity is not.
 2. **Audience.** Who is it for, and what is the first 60 seconds meant to feel like?
 3. **Time.** How many hours a week, for how many weeks? Size the game to fit.
-4. **Budget.** Is there any money for advertising later? Zero is a workable answer.
 
 ## Phase 0: Set up the workshop
 
@@ -115,8 +114,7 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - Ship a visible update on a steady rhythm, weekly if possible, and announce each one. Fresh updates bring players back and help discovery.
 - Build a home for the community: a Roblox group and, if the owner is old enough and willing to moderate, a Discord.
 - Add friend invites and a small reward for playing together.
-- If there is a budget, test Roblox's own ads with a small amount only after next-day return is healthy, so paid visitors stay.
-- Reach out to small Roblox creators who cover the genre. A single video from the right creator can matter more than weeks of ads.
+- Reach out to small Roblox creators who cover the genre. A single video from the right creator can bring a real wave of players.
 
 ## Standards
 
