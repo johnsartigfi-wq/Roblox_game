@@ -40,51 +40,23 @@ Some things stay in her hands whichever option she picks: typing passwords and l
 
 ## Keeping track: the list
 
-You start each session without memory of the last one, and the owner should not have to hold the project in her head. `PROGRESS.md` at the project root is the one home for all of it. Keep it a plain file; do not build tooling for it.
+You start each session without memory of the last one, and the owner should not have to hold the project in her head. `PROGRESS.md` at the project root is the one home for the current phase, her preferences and decisions, the list of open work, and a "Later" section. Keep it a plain file.
 
-`PROGRESS.md` holds four things:
-
-- **Where we are:** the current phase, her preferences and her decisions.
-- **The list:** every open piece of work, as items.
-- **Facts:** things that are true about the project, each with how we know.
-- **Later:** ideas parked for after the current phase.
-
-**The rules.**
-
-1. **One home.** If it is only in chat, it is lost. Write it down the same turn.
-2. **Read before you speak.** Read `PROGRESS.md` and `CLAUDE.md` at the start of every session. Before telling her something is done, open or waiting, check the item, not your memory.
-3. **Every item has a next step and a finish line.** The next step is one action. The finish line is one sentence starting "Finished when" that names something she can see in the running game.
-4. **Four different words.** Planned, built, in the game, and seen working are four different things. Say which one is true and never round up.
+1. **One home.** If it is only in chat, it is lost. Write it down the same turn, and read `PROGRESS.md` and `CLAUDE.md` at the start of every session.
+2. **Every item has a finish line.** One sentence starting "Finished when" that names something she can see in the running game.
+3. **Built is not finished.** Planned, built, in the game, and seen working are four different things. Say which one is true and never round up.
+4. **She closes it.** An item closes when she has played it and says it works. What is left over becomes its own new item.
 5. **Three started at most.** Finish one before taking another.
-6. **Nothing closes with something left.** What is left becomes its own new item, written at that moment.
-7. **The builder does not close it.** An item closes when she has played it and says it works. Tests passing means built, not finished.
-8. **Her words stay her words.** What she asks for becomes an item the same turn, with her words quoted and dated. Do not reword them.
-9. **Bring her decisions, not status.** A question to her is one she can answer yes or no, with your recommendation first. Gather questions and show them once, at the top of the reply.
-10. **Say how you know.** Each fact is marked checked (you ran or opened it this session), told, or assumed. Before claiming something works or is missing, check it.
-
-**An item looks like this.**
+6. **Later.** An idea that is not part of the current phase goes under Later, and the work carries on.
 
 ```
 7. Double jump
-   She said: "can the player double jump?" (2027-01-10)
    Next: add the second jump to the movement script
    Finished when: you can double jump in the running game
    State: built
 ```
 
-**How it plays out.**
-
-| What happens | What goes in the list |
-|---|---|
-| She asks for a double jump | A new item with her words, a next step and a finish line |
-| It is coded and tests pass | State: built. Not finished |
-| It is in the playable game | State: in the game |
-| She plays it and it works | State: seen working. Close it |
-| It works but feels floaty | Close the jump. New item: "tune jump feel" with its own finish line |
-| Three things are half done | Take nothing new. Finish one |
-| A new idea arrives mid-phase | Write it under Later and carry on |
-
-Update `PROGRESS.md` before the session ends, and say in the closing message what is started, what was put down unfinished and what is new.
+Update `PROGRESS.md` before the session ends.
 
 ## Seeing the game
 
