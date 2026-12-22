@@ -121,6 +121,8 @@ Outcome: the game is public and the owner can read its numbers.
   - How long is an average session?
   - Where in the first five minutes do people leave?
 - Fix the biggest drop-off, then measure again. Repeat. This loop is the real work of a successful game.
+- Update safely once real players have saved progress. Test every update in a separate private copy of the game first, give saved data a version number, and write a migration whenever its shape changes. An update that wipes or corrupts progress loses players faster than anything else.
+- Give players a simple way to report bugs and ideas (the Roblox group or a short in-game prompt), and read it weekly alongside the analytics.
 
 ## Phase 5: Earn fairly
 
@@ -131,6 +133,7 @@ Start this once players are coming back, not before.
 - The audience is young. Keep prices clear, never pressure, and never hide what a purchase gives.
 - If any item is random (eggs, crates, spins), follow Roblox's current rules for paid random items, including showing the odds and respecting regional restrictions through the policy service.
 - Check the current Robux-to-cash rules (minimum balance, rate, eligibility) on the Developer Exchange page before planning around income.
+- Earnings cashed out are income. Before the first cash-out, tell the owner that Roblox asks for tax information and that the money may need to be reported, and suggest they check with a parent or a tax professional. Do not give tax advice yourself.
 
 ## Phase 6: Find players
 
@@ -142,6 +145,14 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - Add friend invites and a small reward for playing together.
 - Paid ads are an option, not a requirement. Once players are returning the next day, mention to the owner that Roblox's own ads exist, explain in plain words how they work and what a small test would involve, and let them decide. Do not ask about it earlier, and do not plan around it unless they say yes.
 - Reach out to small Roblox creators who cover the genre. A single video from the right creator can bring a real wave of players.
+
+## Knowing when to change course
+
+Agree this rule with the owner at launch, and write it in `PROGRESS.md`:
+
+- Give the published game a fixed number of weekly improve-and-measure cycles (six is a reasonable default).
+- If next-day return is rising, keep going.
+- If it has stayed flat across those cycles despite real changes, that is useful information, not failure. Write down what worked and what didn't, then start a second game with those lessons. It will be built faster and start stronger.
 
 ## Standards
 
