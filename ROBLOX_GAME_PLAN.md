@@ -43,6 +43,58 @@ You cannot play the game yourself, so do not report something as working because
 - **In Studio:** the map, terrain, lighting and anything built by hand with parts. Rojo does not put these in files by default.
 - Have the owner save the place file to the project folder and publish to Roblox regularly, so hand-built work is never held in one unsaved Studio window. Tell them when a session has changed something they need to save.
 
+## Choosing the model, effort and multi-agent mode
+
+The owner should not have to pick these by feel. You can see the shape of the work before they can, so you choose, say what you chose, and tell them what to switch.
+
+**The settings line.** Open the first reply of each new task with one line:
+
+`Model: X | Effort: X | Multi-agent: on/off`, plus one clause on why.
+
+- Say what the session is on now and what they should pick. You cannot change your own model or effort; the owner switches them in the menus.
+- If the current setting is below what the job needs, say so and wait for the switch. If it is above, say so and carry on.
+- Say it again when a task changes shape (a small fix becomes a hunt) and when a hard stretch ends and the level can drop.
+- Skip it for one-line answers.
+
+**The tiers.** Use the newest model in each tier that the owner's plan offers. If a tier or mode named here is not available, use the closest one and say which.
+
+| Tier | Model family | For |
+|---|---|---|
+| Overseer | Fable | Judgment: the game design, the build plan, what to cut, the review before anything is published, anything a lower tier returned as uncertain |
+| Working | Opus | The day-to-day: building mechanics, fixing bugs, reviewing code |
+| Checking | Sonnet | Mechanical stages: asset lists, data conversion, renames, collecting research |
+| Mechanical | Haiku | A count, a search, a rename, and only where a script checks the result |
+
+- Borderline goes up a tier.
+- A job that mixes kinds of work is routed by its hardest part.
+- Mechanical output is verified by a test or script, not by a bigger model.
+
+**Effort.**
+
+| Level | For |
+|---|---|
+| medium | Routine, well-specified work: status, lists, running checks |
+| high | Anything with judgment or where a miss costs: builds, fixes, reviews, plans the owner reads |
+| extra | Hard cases: a bug nobody can explain, a whole-game audit, a decision with real consequences |
+| max | Almost never, and only after extra fell short |
+
+**Multi-agent workflows** stay off by default; work directly. Ask the owner to switch them on, in one line at the top of the reply, and then wait, only when the job is big: the first full build from the plan, a change across the whole game, a full review, or a bug where a fix has failed twice. Never for quick questions, single edits, or anything that needs the owner's own click, such as publishing.
+
+**Applied to this game.**
+
+| Job | Model | Effort | Multi-agent |
+|---|---|---|---|
+| A quick question, a one-line tweak, a tuning number | the session, direct | no line needed | off |
+| The game design, the build plan, what to cut | Fable | high | off |
+| The demo; one mechanic, one area, one menu; a known bug | Opus | high | off |
+| The first full build, or a change across the whole game | Opus builds, Sonnet does mechanical stages, Fable reviews | high | ask, then wait |
+| A bug nobody can explain, or a fix that failed twice | stop and tell the owner; Opus hunts, Fable rules on the cause | extra | ask |
+| Asset lists, data conversion, renames | Sonnet | medium | off |
+| Purchases, saved-data format changes, text players type, store-page claims | Opus builds, Fable reviews each one, the owner says yes | high | off |
+| The review before publishing | one Fable pass, ending with "what is missing" | high | off |
+
+Tests and reviewers check the code. Only a person checks the screen: the owner plays the changed part before it is called done.
+
 ## What the owner needs
 
 - A computer running Windows or macOS with Roblox Studio installed. Studio does not run on Linux or in a cloud session, so Claude Code should run on that same computer.
