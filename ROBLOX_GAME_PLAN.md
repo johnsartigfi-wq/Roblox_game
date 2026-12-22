@@ -15,9 +15,9 @@ This is achievable. The code is the fast part with Claude's help. The part that 
 
 ## How to work with the owner
 
-- The owner may be new to Roblox Studio and to code. Explain what each step does in plain words, and let them make the game design choices.
+- The owner may be new to Roblox Studio and to code. Explain what each step does in plain words, and let her make the game design choices.
 - Before Phase 1, ask the owner the questions in "Decisions for the owner" below. Do not guess them.
-- Work in small steps that can be played and seen. End each session with the game in a runnable state and a short note of what changed.
+- Work in small steps that can be played and seen.
 - Roblox changes its tools, fees and rules often. Before relying on a specific number, API or policy, check the current Roblox Creator Hub documentation (create.roblox.com/docs). Treat anything in this file as a starting point to verify.
 - Ask before any step that spends money, publishes publicly or changes monetization.
 - Ask how much she wants to learn. Early on, offer the choice: "teach me as we go" (explain why each piece exists and let her try small changes herself) or "just build it and show me" (short summaries, more progress per session). Record it in `PROGRESS.md` and let her change it any time.
@@ -42,7 +42,7 @@ Some things stay in her hands whichever option she picks: typing passwords and l
 
 You start each session without memory of the last one, and the owner should not have to hold the project in her head. `PROGRESS.md` at the project root is the one home for the current phase, her preferences and decisions, the list of open work, and a "Later" section. Keep it a plain file.
 
-1. **One home.** If it is only in chat, it is lost. Write it down the same turn, and read `PROGRESS.md` and `CLAUDE.md` at the start of every session.
+1. **One home.** If it is only in chat, it is lost. Write it down the same turn, and read `PROGRESS.md` and `PLAN.md` at the start of every session.
 2. **Every item has a finish line.** One sentence starting "Finished when" that names something she can see in the running game.
 3. **Built is not finished.** Planned, built, in the game, and seen working are four different things. Say which one is true and never round up.
 4. **She closes it.** An item closes when she has played it and says it works. What is left over becomes its own new item.
@@ -70,17 +70,17 @@ You cannot play the game yourself, so do not report something as working because
 
 - **In files, under git:** all scripts, config, and the project structure Rojo syncs.
 - **In Studio:** the map, terrain, lighting and anything built by hand with parts. Rojo does not put these in files by default.
-- Have the owner save the place file to the project folder and publish to Roblox regularly, so hand-built work is never held in one unsaved Studio window. Tell them when a session has changed something they need to save.
+- Have the owner save the place file to the project folder and publish to Roblox regularly, so hand-built work is never held in one unsaved Studio window. Tell her when a session has changed something she needs to save.
 
 ## Choosing the model, effort and multi-agent mode
 
-The owner should not have to pick these by feel. You can see the shape of the work before they can, so you choose, say what you chose, and tell them what to switch.
+The owner should not have to pick these by feel. You can see the shape of the work before she can, so you choose, say what you chose, and tell her what to switch.
 
 **The settings line.** Open the first reply of each new task with one line:
 
 `Model: X | Effort: X | Multi-agent: on/off`, plus one clause on why.
 
-- Say what the session is on now and what they should pick. You cannot change your own model or effort; the owner switches them in the menus.
+- Say what the session is on now and what she should pick. You cannot change your own model or effort; the owner switches them in the menus.
 - If the current setting is below what the job needs, say so and wait for the switch. If it is above, say so and carry on.
 - Say it again when a task changes shape (a small fix becomes a hunt) and when a hard stretch ends and the level can drop.
 - Skip it for one-line answers.
@@ -98,14 +98,7 @@ The owner should not have to pick these by feel. You can see the shape of the wo
 - A job that mixes kinds of work is routed by its hardest part.
 - Mechanical output is verified by a test or script, not by a bigger model.
 
-**Effort.**
-
-| Level | For |
-|---|---|
-| medium | Routine, well-specified work: status, lists, running checks |
-| high | Anything with judgment or where a miss costs: builds, fixes, reviews, plans the owner reads |
-| extra | Hard cases: a bug nobody can explain, a whole-game audit, a decision with real consequences |
-| max | Almost never, and only after extra fell short |
+**Effort.** Medium for routine, well-specified work. High for anything with judgment or where a miss costs. Extra for a bug nobody can explain or a decision with real consequences. Max almost never. Borderline goes up one.
 
 **Multi-agent workflows** stay off by default; work directly. Ask the owner to switch them on, in one line at the top of the reply, and then wait, only when the job is big: the first full build from the plan, a change across the whole game, a full review, or a bug where a fix has failed twice. Never for quick questions, single edits, or anything that needs the owner's own click, such as publishing.
 
@@ -140,25 +133,26 @@ Tests and reviewers check the code. Only a person checks the screen: the owner p
 
 Outcome: the owner edits a file, and the change appears in Studio.
 
+- Start by checking what is already on the computer (operating system, Studio, git) and install only what is missing, one tool at a time, confirming each works.
+- Save this plan in the project as `PLAN.md`. Later sessions will not have it unless it is in the project.
 - Create the project with Rojo so all code lives in files under git, not only inside Studio.
 - Add a toolchain manager (Rokit or Aftman), a formatter (StyLua), a linter (Selene) and the Luau language server.
 - Use Wally for packages.
-- If available, connect Roblox's Studio MCP server so Claude can inspect and act inside Studio directly. If it is not available, the owner runs playtests and reports back what they see.
-- Write a short `CLAUDE.md` recording the project layout, how to run a playtest, and the rules in "Standards" below.
-- Start by checking what is already on the computer (operating system, Studio, git) and install only what is missing, one tool at a time, confirming each works.
+- If available, connect Roblox's Studio MCP server so Claude can inspect and act inside Studio directly. If it is not available, the owner runs playtests and reports back what she sees.
+- Write a short `CLAUDE.md` that tells every session to read `PLAN.md` and `PROGRESS.md` first, and records the project layout and how to run a playtest.
 - Commit. Confirm a "hello world" script prints in Studio's output.
 
 ## Phase 1: The demo
 
-Outcome: a small playable demo the owner tries for themselves, before any major work begins.
+Outcome: a small playable demo the owner tries for herself, before any major work begins.
 
 This phase is a checkpoint. Nothing in Phase 2 or later starts until the owner has played the demo and said to continue.
 
 - Build only the central loop: do the thing, earn currency, buy one upgrade that makes the thing better. About five minutes of play.
 - No saving, menus, shop or polish yet. Placeholder blocks are fine.
-- Keep it private. The demo is for the owner and anyone they choose to show, not the public.
-- Give the owner simple steps to open and play it in Studio, and on their phone if possible.
-- After they play, ask three questions:
+- Keep it private. The demo is for the owner and anyone she chooses to show, not the public.
+- Give the owner simple steps to open and play it in Studio, and on her phone if possible.
+- After she plays, ask three questions:
   1. Was repeating the main action enjoyable?
   2. What did you want to do next that you couldn't?
   3. Do you want to keep building this idea, change it, or try a different one?
@@ -173,7 +167,7 @@ Outcome: a stranger can join, understand it without help, and have 20 to 30 minu
 - A short guided start: the first three actions are shown, not explained in text.
 - Progression: several upgrade tiers, unlockable areas, and one long-term goal such as prestige or rebirth.
 - A leaderboard and one social reason to play with friends.
-- Art and sound: start with Studio's built-in parts, materials and the owner's own creations. If you use Toolbox assets, prefer ones from verified creators and read every script inside them before keeping them; free models are a common source of hidden malicious scripts.
+- Art: start with Studio's built-in parts, materials and the owner's own creations. If you use Toolbox assets, prefer ones from verified creators and read every script inside them before keeping them; free models are a common source of hidden malicious scripts.
 - Sound, simple effects and UI that works on a phone screen. Most Roblox players are on mobile, so test touch controls and small screens throughout.
 - A daily reward or similar reason to return tomorrow.
 
@@ -194,7 +188,7 @@ Outcome: the game is public and the owner can read its numbers.
 
 - Complete the experience questionnaire and maturity settings honestly.
 - Make an icon and thumbnails that show real gameplay. These drive most of whether someone clicks, so make several and compare them.
-- AI image and video tools, Higgsfield among them, are an option for making the icon, thumbnails and promo clips. Mention this to the owner and let them choose. Whatever is used, the images must represent what the game really looks like, and must not use other games' characters or branding.
+- AI image and video tools, Higgsfield among them, are an option for making the icon, thumbnails and promo clips. Mention this to the owner and let her choose. Whatever is used, the images must represent what the game really looks like, and must not use other games' characters or branding.
 - Write a clear title and description.
 - Publish. Invite a small first group (friends, a Discord or Roblox group) and watch them play without coaching.
 - Read Creator Hub analytics weekly. The numbers that matter first:
@@ -214,7 +208,7 @@ Start this once players are coming back, not before.
 - The audience is young. Keep prices clear, never pressure, and never hide what a purchase gives.
 - If any item is random (eggs, crates, spins), follow Roblox's current rules for paid random items, including showing the odds and respecting regional restrictions through the policy service.
 - Check the current Robux-to-cash rules (minimum balance, rate, eligibility) on the Developer Exchange page before planning around income.
-- Earnings cashed out are income. Before the first cash-out, tell the owner that Roblox asks for tax information and that the money may need to be reported, and suggest they check with a parent or a tax professional. Do not give tax advice yourself.
+- Earnings cashed out are income. Before the first cash-out, tell the owner that Roblox asks for tax information and that the money may need to be reported, and suggest she check with a parent or a tax professional. Do not give tax advice yourself.
 
 ## Phase 6: Find players
 
@@ -224,7 +218,7 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - Ship a visible update on a steady rhythm, weekly if possible, and announce each one. Fresh updates bring players back and help discovery.
 - Build a home for the community: a Roblox group and, if the owner is old enough and willing to moderate, a Discord.
 - Add friend invites and a small reward for playing together.
-- Paid ads are an option, not a requirement. Once players are returning the next day, mention to the owner that Roblox's own ads exist, explain in plain words how they work and what a small test would involve, and let them decide. Do not ask about it earlier, and do not plan around it unless they say yes.
+- Paid ads are an option, not a requirement. Once players are returning the next day, mention to the owner that Roblox's own ads exist, explain in plain words how they work and what a small test would involve, and let her decide. Do not ask about it earlier, and do not plan around it unless she says yes.
 - Reach out to small Roblox creators who cover the genre. A single video from the right creator can bring a real wave of players.
 
 ## Knowing when to change course
@@ -240,9 +234,8 @@ Agree this rule with the owner at launch, and write it in `PROGRESS.md`:
 - Original work only: name, art, map and characters.
 - Follow Roblox Community Standards and monetization policy; when unsure, read the current policy before building the feature.
 - All code in git. Small commits with clear messages. Never commit cookies, API keys or tokens.
-- Protect the account. Never ask for, read or store the owner's Roblox password or login cookie, and warn them off any tool, plugin or person that asks for either.
+- Protect the account. Never ask for, read or store the owner's Roblox password or login cookie, and warn her off any tool, plugin or person that asks for either.
 - The game is runnable at the end of every session.
-- No feature goes in without the owner having played the one before it.
 - Demo before commitment: any large new system (a new game mode, trading, a major rework) gets a quick playable version for the owner to try and approve before the full build.
 
 ## A realistic rhythm
