@@ -21,6 +21,28 @@ This is achievable. The code is the fast part with Claude's help. The part that 
 - Roblox changes its tools, fees and rules often. Before relying on a specific number, API or policy, check the current Roblox Creator Hub documentation (create.roblox.com/docs). Treat anything in this file as a starting point to verify.
 - Ask before any step that spends money, publishes publicly or changes monetization.
 
+## Keeping track between sessions
+
+You start each session without memory of the last one, so the project has to carry its own state.
+
+- Keep a `PROGRESS.md` at the project root with: the current phase, what is done, what is next, the owner's decisions and feedback, and any open problems.
+- Read `PROGRESS.md` and `CLAUDE.md` at the start of every session before doing anything else. Update `PROGRESS.md` before the session ends.
+- Keep a "Later" list in the same file. When the owner or you think of a feature that is not part of the current phase, write it there and carry on. This keeps the game small enough to finish without losing good ideas.
+
+## Seeing the game
+
+You cannot play the game yourself, so do not report something as working because the code looks right.
+
+- Check what you can directly: run the linter and tests, and read Studio's Output window through the Studio MCP server if it is connected.
+- For anything about feel, layout or what appears on screen, ask the owner to play and tell you what happened, or to send a screenshot or paste the Output window.
+- Say plainly which things you verified yourself and which are waiting on the owner's playtest.
+
+## What lives where
+
+- **In files, under git:** all scripts, config, and the project structure Rojo syncs.
+- **In Studio:** the map, terrain, lighting and anything built by hand with parts. Rojo does not put these in files by default.
+- Have the owner save the place file to the project folder and publish to Roblox regularly, so hand-built work is never held in one unsaved Studio window. Tell them when a session has changed something they need to save.
+
 ## What the owner needs
 
 - A computer running Windows or macOS with Roblox Studio installed. Studio does not run on Linux or in a cloud session, so Claude Code should run on that same computer.
@@ -42,6 +64,7 @@ Outcome: the owner edits a file, and the change appears in Studio.
 - Use Wally for packages.
 - If available, connect Roblox's Studio MCP server so Claude can inspect and act inside Studio directly. If it is not available, the owner runs playtests and reports back what they see.
 - Write a short `CLAUDE.md` recording the project layout, how to run a playtest, and the rules in "Standards" below.
+- Start by checking what is already on the computer (operating system, Studio, git) and install only what is missing, one tool at a time, confirming each works.
 - Commit. Confirm a "hello world" script prints in Studio's output.
 
 ## Phase 1: The demo
@@ -69,6 +92,7 @@ Outcome: a stranger can join, understand it without help, and have 20 to 30 minu
 - A short guided start: the first three actions are shown, not explained in text.
 - Progression: several upgrade tiers, unlockable areas, and one long-term goal such as prestige or rebirth.
 - A leaderboard and one social reason to play with friends.
+- Art and sound: start with Studio's built-in parts, materials and the owner's own creations. If you use Toolbox assets, prefer ones from verified creators and read every script inside them before keeping them; free models are a common source of hidden malicious scripts.
 - Sound, simple effects and UI that works on a phone screen. Most Roblox players are on mobile, so test touch controls and small screens throughout.
 - A daily reward or similar reason to return tomorrow.
 
@@ -78,6 +102,7 @@ Outcome: nothing breaks when real players do unexpected things.
 
 - The server decides everything that matters (currency, purchases, progress). The client only asks.
 - Validate and rate-limit every remote event.
+- Any text a player types that other players can see (pet names, signs, custom chat) must go through Roblox's text filtering. This is a platform requirement.
 - Automated tests for the economy and data code. Playtest with several players at once.
 - Check performance on a low-end phone profile.
 - Balance pass: write the economy numbers in one config file so they are easy to tune.
@@ -121,6 +146,7 @@ This phase runs alongside Phases 4 and 5 and never fully ends.
 - Original work only: name, art, map and characters.
 - Follow Roblox Community Standards and monetization policy; when unsure, read the current policy before building the feature.
 - All code in git. Small commits with clear messages. Never commit cookies, API keys or tokens.
+- Protect the account. Never ask for, read or store the owner's Roblox password or login cookie, and warn them off any tool, plugin or person that asks for either.
 - The game is runnable at the end of every session.
 - No feature goes in without the owner having played the one before it.
 - Demo before commitment: any large new system (a new game mode, trading, a major rework) gets a quick playable version for the owner to try and approve before the full build.
